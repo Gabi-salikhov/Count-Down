@@ -1,0 +1,12 @@
+/home/gabi/Desktop/game/build/CMakeFiles/futures_game.dir
+/home/gabi/Desktop/game/build/CMakeFiles/run.dir
+/home/gabi/Desktop/game/build/CMakeFiles/run-debug.dir
+/home/gabi/Desktop/game/build/CMakeFiles/run-editor.dir
+/home/gabi/Desktop/game/build/CMakeFiles/run-fullscreen.dir
+/home/gabi/Desktop/game/build/CMakeFiles/run-mini.dir
+/home/gabi/Desktop/game/build/CMakeFiles/edit_cache.dir
+/home/gabi/Desktop/game/build/CMakeFiles/rebuild_cache.dir
+/home/gabi/Desktop/game/build/CMakeFiles/list_install_components.dir
+/home/gabi/Desktop/game/build/CMakeFiles/install.dir
+/home/gabi/Desktop/game/build/CMakeFiles/install/local.dir
+/home/gabi/Desktop/game/build/CMakeFiles/install/strip.dir

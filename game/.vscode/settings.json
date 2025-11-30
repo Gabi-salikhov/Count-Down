@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "algorithm": "cpp",
+        "fstream": "cpp",
+        "iostream": "cpp",
+        "sstream": "cpp",
+        "iomanip": "cpp",
+        "cmath": "cpp",
+        "ctime": "cpp",
+        "memory": "cpp",
+        "filesystem": "cpp",
+        "map": "cpp"
+    },
+    "CodeGPT.apiKey": "grok"
+}

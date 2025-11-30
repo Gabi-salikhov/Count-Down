@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/futures_game.dir/link.d"
+  "CMakeFiles/futures_game.dir/game.cpp.o"
+  "CMakeFiles/futures_game.dir/game.cpp.o.d"
+  "CMakeFiles/futures_game.dir/main.cpp.o"
+  "CMakeFiles/futures_game.dir/main.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/core/app.cpp.o"
+  "CMakeFiles/futures_game.dir/src/core/app.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/core/inputmanager.cpp.o"
+  "CMakeFiles/futures_game.dir/src/core/inputmanager.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/core/resourcemanager.cpp.o"
+  "CMakeFiles/futures_game.dir/src/core/resourcemanager.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/core/statemanager.cpp.o"
+  "CMakeFiles/futures_game.dir/src/core/statemanager.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/core/uimanager.cpp.o"
+  "CMakeFiles/futures_game.dir/src/core/uimanager.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/core/windowmanager.cpp.o"
+  "CMakeFiles/futures_game.dir/src/core/windowmanager.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/io/level.cpp.o"
+  "CMakeFiles/futures_game.dir/src/io/level.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/io/persistence.cpp.o"
+  "CMakeFiles/futures_game.dir/src/io/persistence.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/ui/button.cpp.o"
+  "CMakeFiles/futures_game.dir/src/ui/button.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/ui/hud.cpp.o"
+  "CMakeFiles/futures_game.dir/src/ui/hud.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/ui/label.cpp.o"
+  "CMakeFiles/futures_game.dir/src/ui/label.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/ui/panel.cpp.o"
+  "CMakeFiles/futures_game.dir/src/ui/panel.cpp.o.d"
+  "CMakeFiles/futures_game.dir/src/ui/uielement.cpp.o"
+  "CMakeFiles/futures_game.dir/src/ui/uielement.cpp.o.d"
+  "bin/futures_game"
+  "bin/futures_game.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/futures_game.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

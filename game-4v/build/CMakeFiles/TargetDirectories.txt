@@ -1,0 +1,3 @@
+/home/gabi/Desktop/game-4v/build/CMakeFiles/futures_game.dir
+/home/gabi/Desktop/game-4v/build/CMakeFiles/edit_cache.dir
+/home/gabi/Desktop/game-4v/build/CMakeFiles/rebuild_cache.dir
